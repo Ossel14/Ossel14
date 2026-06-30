@@ -57,4 +57,4 @@ Instead of just studying theory, I build complex network topologies, simulate cy
 If you want to talk Cloud Architecture, SOC Engineering, Open-Source security monitoring, or automation pipelines, let's get in touch!
 
 * 📧 **Email:** [ossamaelmessaoudi80@gmail.com](mailto:ossamaelmessaoudi80@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com/in/your-profile-url](https://linkedin.com) *(Replace with your actual link!)*
+* 💼 **LinkedIn:** [www.linkedin.com/in/ossama-el-messaoudi-2ab3b941a](www.linkedin.com/in/ossama-el-messaoudi-2ab3b941a)
